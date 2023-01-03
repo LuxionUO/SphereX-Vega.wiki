@@ -1,4 +1,3 @@
-# Functions
 In Vega, there are many functions that allow you to play around to get or read data.
 
 | Command | Type | Description | Example |
