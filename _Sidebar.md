@@ -3,6 +3,7 @@
 * [[Utility|Utility]]
 
 ### Gump Structure
+* [[VegaGlobals|VegaGlobals]]
 * [[VegaDiv|VegaDiv]]
 * [[VegaDivEmpty|VegaDivEmpty]]
 * [[VegaDivSub|VegaDivSub]]
