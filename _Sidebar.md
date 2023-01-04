@@ -1,9 +1,12 @@
 ### General
-* [[Functions|functions]]
-* [[Utility|utility]]
+* [[Functions|Functions]]
+* [[Utility|Utility]]
 
-### Structure
-* [[VegaDiv|vegadiv]]
-* [[VegaDivSub|vegadivsub]]
-* [[VegaBtn|vegabtn]]
-* [[VegaDivSubTrunc|vegadivsubtrunc]]
+### Gump Structure
+* [[VegaDiv|VegaDiv]]
+* [[VegaDivEmpty|VegaDivEmpty]]
+* [[VegaDivSub|VegaDivSub]]
+* [[VegaDivSubEmpty|VegaDivSubEmpty]]
+* [[VegaBtn|VegaBtn]]
+* [[VegaBtnEmpty|VegaBtnEmpty]]
+* [[VegaDivSubTrunc|VegaDivSubTrunc]]
