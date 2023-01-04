@@ -24,3 +24,15 @@ With Vega shortcut library we can translate all the code above with just one lin
 VegaDiv 10,10,200,20,Text Example,0
 ```
 And the result will be the same.
+
+## All Available Elements
+
+| Element | Description |
+| ------- | ----------- |
+| [[VegaDiv]] x,y,width,height,text,color | Place a header cell with a text inside. |
+| [[VegaDivEmpty]] x,y,width,height | Place a header cell without any content. |
+| [[VegaDivSub]] x,y,width,height,text,color | Place a secondary cell with a text inside. |
+| [[VegaDivSubEmpty]] x,y,width,height,text,color | Place a secondary cell without any content. |
+| [[VegaDivSubTrunc]] x,y,width,height,text,color | Place a secondary cell with a truncate text that fit perfectly in the cell sizes. |
+| [[VegaBtn]] x,y,type,text,ButtonID | Place a button with a text next to him |
+| [[VegaBtnEmpty]] x,y,type,ButtonID | Place a button |
