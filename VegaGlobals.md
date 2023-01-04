@@ -1,6 +1,6 @@
 Vega supports a new Dialog logic to create shortcut that allow you to create a pretty tables.
 
-### Old system
+### Traditional system
 ```php
 local.X = 10
 local.Y = 10
