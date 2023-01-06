@@ -36,3 +36,4 @@ And the result will be the same.
 | [[VegaDivSubTrunc]] x,y,width,height,text,color | Place a secondary cell with a truncate text that fit perfectly in the cell sizes. |
 | [[VegaBtn]] x,y,type,text,ButtonID | Place a button with a text next to him |
 | [[VegaBtnEmpty]] x,y,type,ButtonID | Place a button |
+| [[VegaTextarea]] x,y,width,height,color,textID,limit,pretext | Place a Textentry with limited test, set limit to 0 for unlimited text |
